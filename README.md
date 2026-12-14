@@ -1,6 +1,12 @@
-# SEO Audit Skill
+# SEO Audit Skill for Codex and Claude Code
 
-Turn a URL, static export or source repository into a prioritized SEO review with evidence and a retest plan. The agent handles live checks and interpretation. A Python helper collects repeatable HTML evidence offline.
+[![Visit AI Builzone](https://img.shields.io/badge/AI_Builzone-Visit_website-6243e8)](https://aibuilzone.top/?utm_source=github&utm_medium=referral&utm_campaign=seo-audit-skill&utm_content=readme_badge) ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab)
+
+Find indexing conflicts, duplicate metadata and missing image descriptions. Get a prioritized report with evidence, suggested fixes and steps to verify each change.
+
+[Install the skill](#install) · [View the sample audit](example/report.md) · [Run offline](#run-offline)
+
+Use a web-enabled agent for live URLs or run the Python helper locally on saved HTML and static exports.
 
 ## Install
 
@@ -44,3 +50,7 @@ python3 -B -m unittest discover -s tests -v
 Replace example with a UTF-8 HTML file or trusted export directory. Redirect stdout to a JSON file to retain the evidence. Exit 0 means collection succeeded even when review flags exist. Invalid input exits 2.
 
 Directory mode scans .html and .htm files recursively, groups matching titles and descriptions, and reads root robots.txt and sitemap.xml when present. The helper uses a lightweight HTML parser. It does not execute JavaScript, make network requests, validate schema eligibility or measure search performance. Use a browser or HTTP-capable agent for live checks. Reports can include page text and URLs. Review them before sharing.
+
+---
+
+Working on your next website? [Explore AI tools at AI Builzone](https://aibuilzone.top/?utm_source=github&utm_medium=referral&utm_campaign=seo-audit-skill&utm_content=readme_footer).
